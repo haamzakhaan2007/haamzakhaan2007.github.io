@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="description" content="Muhammad Hamza Khan’s engineering portfolio: embedded systems, PCB design, lab instrumentation, and an interactive optical tachometer."><meta name="theme-color" content="#0b1117"><title>Muhammad Hamza Khan | Engineering Portfolio</title><link rel="stylesheet" href="./style.css"></head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><nav class="frame nav" aria-label="Main navigation"><a href="#top" class="brand"><span class="mark">HK</span> <span>Hamza Khan</span></a><div class="navlinks"><a href="#projects">Projects</a><a href="#experience">Experience</a><a href="#contact">Contact</a></div></nav></header>
+<main class="frame" id="main">
+<section id="top" class="hero" aria-labelledby="intro">
+  <div><p class="eyebrow"><span class="indicator"></span> UMass Amherst · Electrical &amp; Computer Engineering</p><h1 id="intro">Muhammad<br>Hamza Khan<span>.</span></h1><p class="lede">I build sensor prototypes, write embedded firmware, and design PCBs. I like projects where the hardware and the code have to agree on what happened.</p><div class="actions"><a class="button strong" href="#projects">Explore my work</a><a class="button plain" href="./tachometer.html">Open 3D demo</a></div></div>
+  <div class="feature" aria-label="Featured project: optical tachometer"><div class="feature-bar"><span>OPTICAL TACHOMETER</span><span>REV A / PCB</span></div>
+   <svg viewBox="0 0 560 350" role="img" aria-label="Illustration of the optical tachometer board with its emitter, phototransistor, comparator, and terminal header">
+   <defs><pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M 24 0 L 0 0 0 24" fill="none" stroke="#263747" stroke-width="1"/></pattern><linearGradient id="board" x2="1" y2="1"><stop stop-color="#20564f"/><stop offset="1" stop-color="#0c2428"/></linearGradient></defs>
+   <rect width="560" height="350" fill="#101923"/><rect width="560" height="350" fill="url(#grid)"/>
+   <path d="M35 55h88m-88 0v64m490-64h-88m88 0v64M35 291h88m-88 0v-64m490 64h-88m88 0v-64" stroke="#496475" opacity=".7" fill="none"/>
+   <g transform="translate(128 75) matrix(1 -.12 .24 .91 0 0)">
+    <rect width="260" height="194" x="4" y="12" rx="10" fill="#061316" stroke="#294454" stroke-width="2"/><rect width="264" height="194" rx="10" fill="url(#board)" stroke="#769e98" stroke-width="2"/>
+    <g fill="#071a20" stroke="#8eac9f" stroke-width="2"><circle cx="14" cy="15" r="5"/><circle cx="250" cy="15" r="5"/><circle cx="14" cy="178" r="5"/><circle cx="250" cy="178" r="5"/></g>
+    <g stroke="#62bfa7" opacity=".65" stroke-width="2" fill="none"><path d="M55 64h35l20 24h22m-79 40h42l25-26h12M153 87h38l25-23h21m-84 39h32l24 20h28m-84 20h44l27-19m-80-61V39h93v25M66 133v24h50l18-14m-75-94h87"/><path d="M82 129v20h73m0-84v-8h45m-128 15v18h18v21H57"/></g>
+    <g fill="#f0ba72"><rect x="33" y="45" width="8" height="9" rx="1"/><rect x="55" y="45" width="8" height="9" rx="1"/><rect x="33" y="130" width="8" height="9" rx="1"/><rect x="55" y="130" width="8" height="9" rx="1"/><rect x="116" y="72" width="6" height="12"/><rect x="129" y="72" width="6" height="12"/><rect x="142" y="72" width="6" height="12"/><rect x="155" y="72" width="6" height="12"/><rect x="116" y="115" width="6" height="12"/><rect x="129" y="115" width="6" height="12"/><rect x="142" y="115" width="6" height="12"/><rect x="155" y="115" width="6" height="12"/></g>
+    <circle cx="48" cy="62" r="16" fill="#803c2d" stroke="#ffb287" stroke-width="2"/><circle cx="48" cy="62" r="8" fill="#ee794e"/><circle cx="48" cy="123" r="16" fill="#142d43" stroke="#b2c9e0" stroke-width="2"/><circle cx="48" cy="123" r="7" fill="#446d8d"/>
+    <rect x="107" y="80" width="61" height="39" rx="4" fill="#0a141b" stroke="#536876"/><path d="M131 80a7 7 0 0 0 14 0" stroke="#9ab0bc" fill="none"/>
+    <rect x="178" y="135" width="28" height="23" rx="3" fill="#25708b" stroke="#648fa1"/><circle cx="196" cy="144" r="6" fill="#d8b16c"/><path d="M193 144h6" stroke="#302519"/>
+    <rect x="221" y="59" width="23" height="76" rx="3" fill="#101b24" stroke="#788f9d"/><g fill="#f0ba72"><circle cx="232" cy="71" r="4"/><circle cx="232" cy="88" r="4"/><circle cx="232" cy="105" r="4"/><circle cx="232" cy="122" r="4"/></g>
+    <g fill="#d7e9e3" font-family="monospace" font-size="9"><text x="28" y="92">940 nm IR</text><text x="26" y="155">PHOTO</text><text x="119" y="103">LM393</text><text x="82" y="172">OPTICAL SENSOR / REV A</text></g>
+   </g>
+   <g fill="#b5c7d5" font-family="monospace" font-size="12"><text x="36" y="29">SENSOR BOARD / ILLUSTRATION</text><text x="36" y="322">SIGNAL:  REFLECTION → PULSE → RPM</text></g>
+   </svg>
+   <div class="feature-foot"><span>Monarch bench setup tested</span><span>Custom PCB simulated</span></div>
+  </div>
+</section>
+<section class="section" id="projects"><p class="eyebrow">Selected work</p><h2>Projects</h2>
+<article class="flagship"><div><p class="eyebrow">Lab instrumentation · Featured project</p><h3>Optical tachometer</h3><p>Built a noncontact RPM measurement setup in Prof. Varghese Mathai’s lab. A reflective marker generated one pulse per revolution. Arduino firmware timed each pulse, and a Python desktop interface displayed the result.</p><p>Designed and simulated a separate two-layer KiCad board with an infrared LED, phototransistor, and adjustable comparator. The custom board has not been fabricated; the lab tests used the Monarch sensor setup.</p><a class="button strong" href="./tachometer.html">Inspect the PCB in 3D</a></div>
+<dl class="stats"><div><dt>1,000–7,000 RPM</dt><dd>Bench motor setpoints</dd></div><div><dt>10,000 RPM</dt><dd>Rev A design target, not a test result</dd></div><div><dt>6.00 ms</dt><dd>Calculated pulse interval at 10,000 RPM</dd></div></dl></article>
+<div class="cards">
+<article><p class="eyebrow">Embedded hardware · Prototype</p><h3>Wearable sensor platform</h3><p>Verified live TMP117 temperature readings on an Arduino over I²C. The broader prototype explores ambient light and optical pulse sensing, with an ESP32 planned for wireless logging. A 1 Hz logging rate is a design goal.</p><p class="tags"><span>TMP117</span><span>Arduino</span><span>I²C</span><span>ESP32</span></p></article>
+<article><p class="eyebrow">Mechatronics · Personal build</p><h3>Four-rotor quadcopter</h3><p>Built a quadcopter and worked on a custom four-layer PCB design for it. My focus was learning to break a larger hardware project into subsystems that can be checked independently. The custom board is presented as design work.</p><p class="tags"><span>PCB design</span><span>System integration</span></p></article>
+<article><p class="eyebrow">Robotics · Project</p><h3>Six-axis robotic arm</h3><p>Explored servo control and a six-degree-of-freedom arm model in MuJoCo. The project connected physical joint motion with a simulation used to reason about the arm’s behavior.</p><p class="tags"><span>Servos</span><span>MuJoCo</span><span>Robotics</span></p></article>
+</div></section>
+<section class="section" id="experience"><p class="eyebrow">Lab and industry</p><h2>Experience</h2><div class="timeline">
+<article><p class="eyebrow">University of Massachusetts Amherst</p><h3>Undergraduate research · Experimental instrumentation</h3><p>In Prof. Varghese Mathai’s lab, built the optical RPM measurement setup, logged repeatability runs, and developed the firmware and live display. Designed and simulated a PCB revision separately from the working lab setup.</p></article>
+<article><p class="eyebrow">Al-Shuaibah photovoltaic project · Jeddah</p><h3>Engineering internship · Utility-scale solar</h3><p>Studied inverter sizing, transformer step-up, and how shading and irradiance affect array layout. Analyzed an illustrative 14 MWdc / 10.77 MWac design with a 1.30 DC/AC ratio; the example was an engineering exercise, not the plant’s capacity.</p></article></div></section>
+<section class="section toolbox" id="about"><div><p class="eyebrow">Education</p><h2>UMass Amherst</h2><p>B.S. in Electrical and Computer Engineering · Expected May 2030</p></div><div><p class="eyebrow">Tools I use</p><p class="tags"><span>KiCad</span><span>Embedded C++</span><span>Python</span><span>Arduino</span><span>ESP32</span><span>SPICE</span><span>MATLAB</span></p></div></section>
+<section class="contact section" id="contact"><div><p class="eyebrow">Summer 2027</p><h2>Let’s talk engineering.</h2><p>I’m interested in internships in embedded systems, hardware test, and PCB design.</p></div><a class="button strong" href="https://www.linkedin.com/in/hamza-khan-485a33440/" rel="me">Connect on LinkedIn</a></section>
+</main><footer class="frame footer"><span>Muhammad Hamza Khan</span><span>Amherst, Massachusetts</span></footer>
+</body></html>
